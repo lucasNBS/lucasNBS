@@ -1,6 +1,6 @@
-# Hello There! 👋
-
 <img src="./images/banner1.png" width="100%" />
+
+Hello There! 👋
 
 I am **LucasNBS**.
 
