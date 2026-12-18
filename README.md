@@ -2,20 +2,20 @@
 
 Hello There! 👋
 
-I am **LucasNBS**.
+I'm **LucasNBS**, a **software developer** working on production web applications since **2022**.
 
-I am a Full Stack Developer focused on building maintainable web applications with **Next.js**, **React.js** **TypeScript**, **Django**, **Django REST Framework** and **Python**.
+My experience spans front-end and back-end development, with a strong focus on building and evolving maintainable systems using **Next.js**, **React.js**, **TypeScript**, **Django**, **Django REST Framework** and **Python**.
 
-I have experience working on production systems since 2022, contributing to front-end and back-end development, API integrations, refactoring, performance improvements, accessibility, testing and system maintenance.
+I've worked on web platforms used by large user bases, contributing to application development, API integrations, refactoring, performance and accessibility improvements, automated testing and ongoing system maintenance.
 
-Currently studying Systems Analysis and Development at IFRN and deepening my knowledge in system design and software architecture.
+I'm currently studying **Systems Analysis and Development** at IFRN and expanding my knowledge in software architecture, system design and AI engineering.
 
 ## Tech Stack
 
 **Front-end:** Next.js, React.js, TypeScript, JavaScript, HTML, CSS  
 **Back-end:** Django, Django REST Framework, Python, REST APIs, PostgreSQL  
-**Tools:** Docker, Git, GitHub Actions, CI/CD, NGINX, Codex  
-**Practices:** Testing, refactoring, accessibility, SEO, performance and componentization
+**Infrastructure & Tools:** Git, GitHub Actions, CI/CD, Docker, NGINX, AWS, Codex  
+**Engineering Practices:** Testing, refactoring, accessibility, SEO, performance and componentization
 
 ## Contact
 
