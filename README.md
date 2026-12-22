@@ -14,7 +14,7 @@ I'm currently studying **Systems Analysis and Development** at IFRN and expandin
 Front-end development for a platform that connects advertisers and publishers across multiple media formats. I work mainly with React.js and TypeScript, building and maintaining administrative flows such as dashboards, curation, disputes, audits, and finance.
 
 **NADIC - RIEH** ( 04/2024 - Present ) - Full-stack Developer  
-Full-stack development across multiple areas of a nationwide hybrid education platform used by more than 140 thousando students in Brazil. I work with Next.js, TypeScript, Python, Django, and Django REST Framework, contributing to front-end and back-end development, refactoring, APIs, testing, and production maintenance.
+Full-stack development across multiple areas of a nationwide hybrid education platform used by more than 140 thousand students in Brazil. I work with Next.js, TypeScript, Python, Django, and Django REST Framework, contributing to front-end and back-end development, refactoring, APIs, testing, and production maintenance.
 
 **Pechinchou** ( 12/2022 - 04/2024 ) - Front-end Developer  
 Front-end development on a large promotions platform with more than 1 million users. I worked with Next.js and TypeScript on responsive interfaces, performance optimization, SEO, accessibility, data visualization, and complex component refactoring.
