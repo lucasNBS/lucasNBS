@@ -19,6 +19,14 @@ Full-stack development across multiple areas of a nationwide hybrid education pl
 **Pechinchou** ( 12/2022 - 04/2024 ) - Front-end Developer  
 Front-end development on a large promotions platform with more than 1 million users. I worked with Next.js and TypeScript on responsive interfaces, performance optimization, SEO, accessibility, data visualization, and complex component refactoring.
 
+## Projects
+
+**Noto** ( 07/2024 - 10/2024 ) - [Link](https://github.com/lucasNBS/noto)  
+A full-stack note-taking and collaboration application built with Python, Django, Django REST Framework, and PostgreSQL. Features authentication, notes, folders, tags, sharing with access levels, Docker, NGINX, automated testing, and CI/CD with GitHub Actions.
+
+**TaskLane** ( 12/2026 ) - [Link](https://github.com/lucasNBS/tasklane)  
+A full-stack task management application built with React, TypeScript, Fastify, and SQLite. Developed as the supporting project for a React.js course taught at ETAL 2026, covering modern React development and supporting ecosystem tools.
+
 ## Tech Stack
 
 **Front-end:** Next.js, React.js, TypeScript, JavaScript, HTML, CSS  
